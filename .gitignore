@@ -47,4 +47,4 @@ yarn-debug.log*
 yarn-error.log*
 
 # ---- Documentation ----
-docs/cascade-role.md
+# docs/cascade-role.md moved to projects folder
